@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/*.joblib
+models/*.json
+!models/credit_risk_model.joblib
+!models/training_metrics.json
+data/raw/dataset.csv
+data/processed/
